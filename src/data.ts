@@ -80,13 +80,10 @@ export const ROUTES: Record<string, (string | LatLng)[]> = {
 // Baked fallback — overridden live from data.gov.sg at runtime (see lib/clean.ts).
 // CLEAN_ASOF + CLEAN_BAKED are rewritten weekly by scripts/refresh_clean.py (GitHub Action);
 // keep both declarations' shape intact or the script will refuse to run.
-export const CLEAN_ASOF = "10 Dec 2026";
+export const CLEAN_ASOF = "17 Dec 2026";
 export const CLEAN_BAKED: Record<string, string> = {
   "Bedok 85 Fengshan":"28–29 Dec",
-  "Changi Village Hawker Centre":"Q4 TBC",
-  "ABC Brickworks Market":"14–15 Dec",
-  "Old Airport Road Food Centre":"7–10 Dec",
-  "Tampines Round Market":"14–16 Dec"
+  "Changi Village Hawker Centre":"Q4 TBC"
 };
 
 /** Date the hand-curated notices/parks below were last checked. Not touched by automation. */
